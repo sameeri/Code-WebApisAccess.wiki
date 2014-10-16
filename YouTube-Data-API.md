@@ -4,8 +4,8 @@ We are going to discover, interact and learn the YouTube Data API. This is our p
 
 Before anything, we need an API Key.
  - Go to `developer console`.
- - Create a Project
- - Make a public key (We only need Read Access)
+ - Create a `Project`
+ - Make a `public key` (We only need `Read Access`)
  - Give project access to YouTube Data API. In other words, set YouTube API access to `ON`.
 
 With an API Key, we can now access the API. There are two ways, we can do this.
