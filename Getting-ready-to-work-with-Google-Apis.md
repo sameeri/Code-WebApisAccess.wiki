@@ -39,6 +39,16 @@ Every project can have access to one or more Google Apis. You have to just turn 
 
 ![Turning on APIs](https://github.com/sameeri/Code-WebApisAccess/blob/develop/resources/images/google/apis-2.GIF)
 
-#### `Refferers`
+#### `Creating Keys`
 
-#### `Project Settings`
+Keys can be created very easily. Just go the `Credentials` portion of the `APIs & Auth` section. Time to create keys. Both OAuth 2.0 ClientIds and Public Keys can be generated here. 
+
+You would however have to specify, what kind of an application (Android, Browser iOS, Server), the API would be accessed from.
+
+#### `Referers`
+
+When you create a `Browser key`, you can specify which referers the API can be accessed from. If you don't specify any referer, then the API Key can be accessed from anywhere. Typically, you would want to add a referer to your domain. 
+
+#### `Other Project Settings`
+
+Each Google might have a limit on how many requests you can make per day. If your application makes a lot of calls to a certain API, then it might be time for you to consider buying the service. Billing is another project setting that you work come across in your Project settings. You could also monitor the usage of your application, Store your code or link a Github repo to your project.
