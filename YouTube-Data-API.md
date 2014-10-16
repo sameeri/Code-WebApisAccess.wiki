@@ -19,7 +19,7 @@ Google provides a lot of [`client libraries`](https://developers.google.com/yout
 
 
 ### Table of Contents
-[The various `resources` of the YouTube Data API](https://github.com/sameeri/Code-WebApisAccess/wiki/Load-the-YouTube-Data-API-and-Observe-the-resources)
+[The various `resources` of the YouTube Data API](https://github.com/sameeri/Code-WebApisAccess/wiki/YouTube-Data-API-resources)
 
 [Interacting with the `Search` resource](https://github.com/sameeri/Code-WebApisAccess/wiki/Interacting-with-the-Search-resource)
 
