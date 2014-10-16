@@ -18,6 +18,7 @@ Assuming you have done everything correctly, with an API Key, we can now access 
 
 
 ### Table of Contents
+[Loading the YouTube Data API](https://github.com/sameeri/Code-WebApisAccess/wiki/Loading-the-YouTube-Data-API)
 [The various `resources` of the YouTube Data API](https://github.com/sameeri/Code-WebApisAccess/wiki/YouTube-Data-API-resources)
 
 [Interacting with the `Search` resource](https://github.com/sameeri/Code-WebApisAccess/wiki/Interacting-with-the-Search-resource)
