@@ -12,7 +12,7 @@ If you do not understand the above steps, have never done it, then first read th
 
 Assuming you have done everything correctly, with an API Key, we can now access the API. There are two ways, we can do this.
 
-1. Use a client library with your choice of programming language. For example JavaScript users could use the Google API JavaScript Client library.
+1. Use a client library with your choice of programming language. For example JavaScript users could use the [Google API JavaScript Client library](https://github.com/sameeri/Code-WebApisAccess/wiki/The-Google-API-JS-Client-library).
 
 2. Use a standard `HTTP URL`.
 
