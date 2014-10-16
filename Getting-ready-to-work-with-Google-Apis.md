@@ -4,9 +4,13 @@ This page is a `gist` of the available [documentation](https://developers.google
 
 The [Developer console](https://console.developers.google.com) is an where we would start. Any registered Google user can access this console. The console is a web interface. It allows you to manage your projects.
 
+![Developer console](https://github.com/sameeri/Code-WebApisAccess/blob/develop/resources/images/google/developer%20console.GIF)
+
 #### `Projects`
 
 So what is a `Project`. A project is a collection of information telling Google how you are intending to use one or more of it's Apis, the Api keys that would be necessary, the team etc. It also lets you handle other stuff such as billing. The first step to use any Google Api, is to [`create a project`](https://console.developers.google.com/project).  When you create a project, you can now configure it with detailed information. What kind of an application you are intending to use a Google API for: Whether it would be used on a mobile platform, a user's browser etc. You would also like to configure the Api's themselves specifying which Apis to use. Api access management is done through Api Keys. Each project has a unqiue `Project Id`.
+
+![Project properties](https://github.com/sameeri/Code-WebApisAccess/blob/develop/resources/images/google/Project%20properties.GIF)
 
 #### `Api Keys`
 
