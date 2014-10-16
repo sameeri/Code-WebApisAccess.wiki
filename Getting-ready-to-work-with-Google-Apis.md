@@ -6,21 +6,25 @@ The `Developer console` is an where we would start. Any registered Google user c
 
 #### `Projects`
 
-So what is a `Project`. A project is a collection of information telling Google how you are intending to use one or more of it's Apis, the Api keys that would be necessary, the team etc. It also lets you handle other stuff such as billing. The first step to use any Google Api, is to create a project. When you create a project, you can now configure it with detailed information. What kind of an application you are intending to use a Google API for: Whether it would be used on a mobile platform, a user's browser etc. You would also like to configure the Api's themselves specifying which Apis to use. Also, each Api request you make, has to have an API Key. Api Keys are managed at a project level.
+So what is a `Project`. A project is a collection of information telling Google how you are intending to use one or more of it's Apis, the Api keys that would be necessary, the team etc. It also lets you handle other stuff such as billing. The first step to use any Google Api, is to create a project. When you create a project, you can now configure it with detailed information. What kind of an application you are intending to use a Google API for: Whether it would be used on a mobile platform, a user's browser etc. You would also like to configure the Api's themselves specifying which Apis to use. Also, each Api request you make, has to have an API Key. Api Keys are managed at a project level. Each project has a unqiue `Project Id`.
 
 #### `Api Keys`
 Apis can be used in two ways.
- 1.`Read` data 
+ 1. `Read` data 
  2. `Read/Write` data
 
-Since Google owns it's data. It has API access restriction mechanisms. 
+Since Google owns it's data, it has API access restriction mechanisms. 
 
-Based on the two styles of API usage, there are two kinds of Api Keys, that a developer could create.
+There are two ways Google grant's access to an API.
 
-1. Public key
-2. OAuth 2.0 key
+1. Via a `Public Key`
+2. Via an `OAuth 2.0 token`
+
+You could generate multiple keys, for various kinds of applications.
 
 #### `Giving API Access to a Project`
+
+Every project can have access to one or more Google Apis. You have to just turn them `ON` by going to the `APIs` section for that particular project in the developer console. Let's say you want to use the `YouTube Data Api` in your project, just turn it on. Easy Peasy!
 
 #### `Refferers`
 
