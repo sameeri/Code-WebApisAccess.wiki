@@ -1,6 +1,7 @@
 ### Table of Contents
 
 [Getting started with YouTube Data Api](https://github.com/sameeri/Code-WebApisAccess/wiki/Getting-started-with-the-YouTube-data-API)
+
 [Loading the YouTube Data API](https://github.com/sameeri/Code-WebApisAccess/wiki/Loading-the-YouTube-Data-API)
 
 [The various `resources` of the YouTube Data API](https://github.com/sameeri/Code-WebApisAccess/wiki/YouTube-Data-API-resources)
