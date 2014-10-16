@@ -14,7 +14,7 @@ console.log(gapi);
 To begin interacting with any Google API, we need an API Key! Assuming you have a key, 
 
 ```js
-var apiKey = 'AIzaSyAk3A9qsL9qNj0luVAOaMNbgRDguRQDh0g';
+var apiKey = 'blahMyAp1Key1sAwes0me';
 ```
 With an API key, we can now perform requests. Yay!
 
