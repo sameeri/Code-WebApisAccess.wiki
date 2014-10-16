@@ -12,8 +12,7 @@ If you do not understand the above steps, have never done it, then first read th
 
 Assuming you have done everything correctly, with an API Key, we can now access the API. There are two ways, we can do this.
 
-1. Use the [JS Client library](https://code.google.com/p/google-api-javascript-client/). 
-Google provides a lot of [`client libraries`](https://developers.google.com/youtube/v3/libraries) for accessing the API using different languages. We shall be using JavaScript. Whatever language you choose, the concepts should remain the same. The client library for JavaScript, is located at [https://apis.google.com/js/client.js](https://apis.google.com/js/client.js). You can download this and use it in your application. Or maybe you are interested in seeing the source. You can get the source [here](https://code.google.com/p/google-api-javascript-client/source/checkout).
+1. Use a client library with your choice of programming language. For example JavaScript users could use the Google API JavaScript Client library.
 
 2. Use a standard `HTTP URL`.
 
