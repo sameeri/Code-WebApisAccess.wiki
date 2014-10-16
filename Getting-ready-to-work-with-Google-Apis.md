@@ -27,9 +27,17 @@ There are two ways Google grant's access to an API.
 
 You could generate multiple keys, for various kinds of applications.
 
+![Project API Keys](https://github.com/sameeri/Code-WebApisAccess/blob/develop/resources/images/google/Authentication.GIF)
+
+See this post to actually create keys.
+
 #### `Giving API Access to a Project`
 
 Every project can have access to one or more Google Apis. You have to just turn them `ON` by going to the `APIs` section for that particular project in the developer console. Let's say you want to use the `YouTube Data Api` in your project, just turn it on. Easy Peasy!
+
+![Apis section](https://github.com/sameeri/Code-WebApisAccess/blob/develop/resources/images/google/apis.GIF)
+
+[https://github.com/sameeri/Code-WebApisAccess/blob/develop/resources/images/google/apis-2.GIF](Turning on an API)
 
 #### `Refferers`
 
