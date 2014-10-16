@@ -37,7 +37,7 @@ Every project can have access to one or more Google Apis. You have to just turn 
 
 ![Apis section](https://github.com/sameeri/Code-WebApisAccess/blob/develop/resources/images/google/apis.GIF)
 
-[https://github.com/sameeri/Code-WebApisAccess/blob/develop/resources/images/google/apis-2.GIF](Turning on an API)
+![Turning on APIs](https://github.com/sameeri/Code-WebApisAccess/blob/develop/resources/images/google/apis-2.GIF)
 
 #### `Refferers`
 
