@@ -8,6 +8,12 @@
 
 [Interacting with the `Search` resource](https://github.com/sameeri/Code-WebApisAccess/wiki/Interacting-with-the-Search-resource)
 
+[Google Client JS API  Under the scenes](Google-Client-JS-API-under-the-scenes)
+
+[YouTube API HTTP Access](https://github.com/sameeri/Code-WebApisAccess/wiki/YouTube-API-HTTP-Access)
+
+
+
 ###Resources
 
 https://developers.google.com/youtube/v3/getting-started
