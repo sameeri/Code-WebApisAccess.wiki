@@ -13,6 +13,8 @@ Every platform has support to make HTTP requests. This is very common, since HTT
 
 Since Web API `endpoints` are plain `URLs` with `query parameters`, we can use any `http client` to access a Web API. That means, this includes a browser too. So, we should be able to access a YouTube Search resource via the browser, if we construct the URL appropriately. Below is a request made to the YouTube Data API using a browser.
 
+[Image]
+
 Using JavaScript, in the browser, we could use an `XMLHttpRequest` object or use a library like `jQuery` to make an `ajax` request.
 
 [JSFiddle code] demonstrating the same.
