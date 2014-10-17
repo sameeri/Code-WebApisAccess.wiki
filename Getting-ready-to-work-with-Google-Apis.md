@@ -45,9 +45,25 @@ Keys can be created very easily. Just go the `Credentials` portion of the `APIs 
 
 You would however have to specify, what kind of an application (Android, Browser iOS, Server), the API would be accessed from.
 
+![Create a Public Key](https://github.com/sameeri/Code-WebApisAccess/blob/develop/resources/images/google/new%20key.GIF)
+
+![Creating an OAuth 2.0 Client ID](https://github.com/sameeri/Code-WebApisAccess/blob/develop/resources/images/google/OAuth%20Client%20ID.GIF)
+
+Server side interactions need a special key. A `public-private key pair` is generated, when you choose a server option. It's the developer's responsibility to safegaurd the `private key`.
+
+![Creating a Server key](https://github.com/sameeri/Code-WebApisAccess/blob/develop/resources/images/google/Public-Private%20key.GIF)
+
+#### Deleting and Regenerating keys
+
+A developer also has the option of deleting an existing key or regenerate a key for an existing setting.
+
+![Regenerate a key](https://github.com/sameeri/Code-WebApisAccess/blob/develop/resources/images/google/regenrate%20key.GIF)
+
 #### `Referers`
 
 When you create a `Browser key`, you can specify which referers the API can be accessed from. If you don't specify any referer, then the API Key can be accessed from anywhere. Typically, you would want to add a referer to your domain. 
+
+![Browser Key referers](https://github.com/sameeri/Code-WebApisAccess/blob/develop/resources/images/google/key%20for%20browser%20apps.GIF)
 
 #### `Other Project Settings`
 
