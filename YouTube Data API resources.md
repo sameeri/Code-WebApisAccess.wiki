@@ -1,8 +1,6 @@
+Note: All the code can be found here [(http://jsfiddle.net/sameeri/vec99ebq)](http://jsfiddle.net/sameeri/vec99ebq)
+
 Okay! Once, we have successfully loaded the youtube api, we would like to go ahead and work with it. But what's available for us?
-
-Here is the fiddle that you could work with. Just replace the `Api Key` with your own. (My key won't work, cause i delete them.)
-
-[Code on JSFiddle](http://jsfiddle.net/sameeri/vec99ebq)
 
 YouTube Data API has a lot of `resources` that we could work with.
 
