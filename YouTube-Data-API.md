@@ -6,7 +6,7 @@
 
 [The various `resources` of the YouTube Data API](https://github.com/sameeri/Code-WebApisAccess/wiki/YouTube-Data-API-resources)
 
-[Interacting with the `Search` resource](https://github.com/sameeri/Code-WebApisAccess/wiki/Interacting-with-the-Search-resource)
+[Interacting with the `Search` resource](https://github.com/sameeri/Code-WebApisAccess/wiki/Interacting-with-the-YouTube-Search-resource)
 
 [Google Client JS API  Under the scenes](Google-Client-JS-API-under-the-scenes)
 
