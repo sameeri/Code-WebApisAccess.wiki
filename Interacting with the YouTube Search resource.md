@@ -14,6 +14,7 @@ gapi.client.load('youtube', 'v3').then(function makeASearchRequest(){
      console.log(gapi.client.youtube.search);
 });
 ```
+#### `Operations & Required Parameters`
 
 The search resource can perform a list operation. We can invoke the `search.list`, when the gapi has loaded.
 Since list is a function, we need to pass in parameters. So what parameters should we be passing. Let's pass nothing and see how the resource behaves.  
@@ -61,3 +62,7 @@ gapi.client.load('youtube', 'v3').then(function makeASearchRequest(){
     gapi.client.youtube.search.list({part:'id, snippet'}).execute();
 }); 
 ```
+
+#### `Optional Parameters`
+
+#### `Result`
