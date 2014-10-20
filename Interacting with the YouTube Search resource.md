@@ -1,4 +1,4 @@
-You can find the code discussed in this [fiddle](http://jsfiddle.net/sameeri/vdm29o8k).
+Note: You can find the code discussed in this fiddle, [http://jsfiddle.net/sameeri/vdm29o8k](http://jsfiddle.net/sameeri/vdm29o8k).
 
 Our references for the `Search` resource are 
 
