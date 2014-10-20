@@ -24,3 +24,5 @@ In the `console` we should see an array of the resource names.
 ```json
 ["activities", "kB", "channelBanners", "channelSections", "channels", "guideCategories", "i18nLanguages", "i18nRegions", "liveBroadcasts", "liveStreams", "playlistItems", "playlists", "search", "subscriptions", "thumbnails", "videoCategories", "videos", "watermarks"]
 ```
+
+Now that we know resources, we can do something with them. 
