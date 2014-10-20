@@ -52,7 +52,7 @@ The `part` parameter can take values `id` and `snippet`.
 
 |Parameter|Required|Values|
 |---------|--------|------|
-|part|yes|'id'/ 'snippet' / 'id,snippet`|
+|part|yes|'id'/ 'snippet'|
     
 ```js
 gapi.client.load('youtube', 'v3').then(function makeASearchRequest(){
