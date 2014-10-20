@@ -1,6 +1,6 @@
-To work with the YouTube Data API, you have to first have the Google Client JS library loaded in your application.
-
 Note: All the code can be found here http://jsfiddle.net/sameeri/qj6hp6b8/
+
+To work with the YouTube Data API, you have to first have the Google Client JS library loaded in your application.
 
 ```html
 <script src="https://apis.google.com/js/client.js"></script>
