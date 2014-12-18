@@ -1,4 +1,4 @@
-Take a look at some of [`API Providers`](https://apigee.com/providers) through Apigee's web console. Industry leaders like **Google**, **Microsoft**, **Yahoo** have some sort of an API to provide a way to access their application data. Google Maps API, YouTube Data API, Twitter API are some of the most popular ones, that people talk about and use. The latest one i have heard about is an `Agriculture Data` API, developed by a company called 
+Take a look at some of [`API Providers`](https://apigee.com/providers) through Apigee's web console. Industry leaders like **Google**, **Microsoft**, **Yahoo** have some sort of an API to provide a way to access their application data. Google Maps API, YouTube Data API, Twitter API are some of the most popular ones, that people talk about and use. The latest one i have heard about is an `Agriculture Data` API. 
 
 Web APIs are common for internal applications usage too. That is, let's say a company has some application. It might depend on a Web API that is only known to the company. It is not publicly exposed. It's private. 
 
