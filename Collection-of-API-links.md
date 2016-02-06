@@ -13,10 +13,14 @@ API Example list:
 * https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&playlistId=PL7E6DE3536C6515F5&key=AIzaSyAk3A9qsL9qNj0luVAOaMNbgRDguRQDh0g
 
 
+### FitBit
+https://apigee.com/console/fitbit
 
-https://apigee.com/console/fitbit                      FitBit
-https://apigee.com/console/facebook               Facebook
-https://apigee.com/console/twitter                   Twitter
+### Facebook
+https://apigee.com/console/facebook
+
+### Twitter
+https://apigee.com/console/twitter 
 
 
 A comprehensive list of all the companies can be found at
