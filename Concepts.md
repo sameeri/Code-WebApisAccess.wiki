@@ -1,53 +1,50 @@
-Http
-Web Services 
-Web APIs
-Client 
-Server
-Messages 
-Request 
-Response 
-Message Header 
-Message Body
-Status codes
-HTTP verbs/ methods
-DNS
-Hostname/Domain name
-YouTube API
-GOOGLE MAPS API 
-Github API
-localhost
-Domain name resolution
-URL
-URL parts
-Query parameters 
-CRUD operations 
-IP Addresses 
-IP 4 and IP v 6
-RFC 2616
+* http
+* Web Services 
+* Web APIs
+* Client 
+* Server
+* Messages 
+* Request 
+* Response 
+* Message Header 
+* Message Body
+* Status codes
+* HTTP verbs/ methods
+* DNS
+* Hostname/Domain name
+* localhost
+* Domain name resolution process
+* URL
+* URL parts
+* Query parameters 
+* CRUD operations 
+* IP Addresses 
+* IP 4 and IP v 6
+* RFC 2616
 
-REST API
-Resources 
-Resource data representation
-JSON
-XML
+* REST API
+* Resources 
+* Resource data representation
+* JSON
+* XML
 
-API keys and data security
+* API keys and data security
 
-curl
-Tracert
-Nslookup
-Ipconfig
+* curl
+* Tracert
+* Nslookup
+* Ipconfig
 
-Getting help for a command
+* Getting help for a command
 
-WSDL
-SOAP
+* WSDL
+* SOAP
 
-Endpoints
+* Endpoints
 
-Set of tests - Test Suite
+* Set of tests - Test Suite
 
-BASH
+* BASH
 
 Programming 
 Pair Programming 
@@ -94,3 +91,7 @@ Some APIS are read only. Some are Read/ Write.
 An API serving Weather data would mostly be a read only Web service.
 
 Data driven applications
+
+* YouTube API
+GOOGLE MAPS API 
+Github API
